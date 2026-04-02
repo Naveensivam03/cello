@@ -1,0 +1,41 @@
+:root {
+  /* Step 1 Changes */
+  --page-bg: #F0EAE0;
+  --surface: #E8E0D4;
+  --surface-alt: #EDE5D8;
+  --sidebar-bg: #18110A;
+  --sidebar-active-bg: #221810;
+  --border-subtle: #D4CAB8;
+  --border-mid: #C8BFB0;
+  --text-primary: #1A1208;
+  --text-secondary: #7A6A58;
+  --text-muted: #A89880;
+  --rust: #C4622D;
+  --rust-deep: #9B2C1E;
+  --amber: #B87820;
+  --green: #2D6E4A;
+  --sidebar-w: 210px;
+
+  /* Font Tokens */
+  --font-display: 'Inter', sans-serif;
+  --font-ui: 'Instrument Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --radius-panel: 0px;
+  --radius-btn: 0px;
+
+  /* Legacy / Internal variables (kept for compatibility where not overridden) */
+  --bg-page: var(--page-bg);
+  --bg-panel: var(--surface);
+  --bg-sidebar: var(--sidebar-bg);
+  --bg-topbar: #0F0A05;
+  /* Defined in Step 2 */
+  --bg-header: #E0D8CC;
+  /* Neutral/Header background */
+
+  --border-default: 1px solid var(--border-subtle);
+  --border-inner: 1px solid var(--border-subtle);
+  --border-row: 1px solid var(--border-subtle);
+
+  --radius-chip: 0px;
+}
